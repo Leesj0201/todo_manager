@@ -102,3 +102,5 @@ tests/test_utils.py ........  [100%]
 - **학번**: 20241234  
 - **이메일**: honggildong@example.com  
 - **GitHub**: https://github.com/honggildong/todo_manager
+
+- **GitHub**: https://github.com/Leesj0201/todo_manager
